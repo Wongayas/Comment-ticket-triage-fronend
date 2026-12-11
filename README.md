@@ -1,17 +1,62 @@
-# React + Vite
+# Comment-Ticket-Triage (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A React frontend for the Comment-Ticket-Triage application, built with React and Vite.
 
-Currently, two official plugins are available:
+## Live Application
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Insert your Vercel deployment URL]
 
-## React Compiler
+## Application Navigation
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The application provides three navigation buttons in the header:
 
-## Expanding the Oxlint configuration
+- **Comment** – Displays comments retrieved from `GET /comments`.
+- **Ticket** – Displays tickets retrieved from `GET /tickets`.
+- **Submit** – Allows users to submit a comment for AI classification via `POST /comments`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
-# Comment-ticket-triage-fronend
+Additionally, clicking an individual ticket opens its details using `GET /tickets/{id}`.
+
+All four API endpoints can therefore be accessed through the application's UI.
+
+## Technologies
+
+- React
+- Vite
+- JavaScript
+- Axios
+- CSS
+
+## Setup Instructions
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+   ```bash
+   git clone [your-frontend-repository-url]
+   ```
+
+2. Navigate to the project directory:
+
+   ```bash
+   cd Comment-ticket-triage-fronend
+   ```
+
+3. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+4. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+The application will be available at the local URL displayed in your terminal.
